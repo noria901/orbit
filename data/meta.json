@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T02:46:35Z",
+  "generated_at": "2026-12-03T02:28:21Z",
   "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "group": "active",
-  "satellite_count": 15805,
+  "satellite_count": 15802,
   "licence_note": "CelesTrak GP/TLE data — see https://celestrak.org/NORAD/documentation/ ; fetched once per scheduled Action run per CelesTrak's usage policy, not per site visitor."
 }
